@@ -1,0 +1,52 @@
+# Task 1: Scan Your Local Network for Open Ports
+
+## 🎯 Objective
+To discover open ports on devices in the local network and understand network exposure.
+
+## 🧰 Tools Used
+- Nmap
+- Wireshark (optional)
+
+## 🛠 Steps Performed
+1. Installed Nmap.
+2. Found local IP range (e.g., 192.168.1.0/24).
+3. Ran TCP SYN scan using: `nmap -sS 192.168.1.0/24`.
+4. Saved scan results.
+5. (Optional) Captured packets using Wireshark.
+6. Researched services running on open ports.
+7. Identified potential security risks.
+
+## 🔍 Findings
+- List of active IPs and open ports.
+- Common services detected.
+- Security risks observed.
+
+## 🔐 Recommendations
+- Disable unused services.
+- Use firewalls to block unnecessary ports.
+- Keep systems updated.
+
+## 🧠 Interview Questions Answered
+1. **What is an open port?**  
+   An open port is a network port that accepts incoming connections.
+
+2. **How does Nmap perform a TCP SYN scan?**  
+   It sends SYN packets and waits for SYN-ACK responses to identify open ports.
+
+3. **What risks are associated with open ports?**  
+   They can expose services to attacks if not secured.
+
+4. **Explain the difference between TCP and UDP scanning.**  
+   TCP is connection-based; UDP is connectionless and harder to detect.
+
+5. **How can open ports be secured?**  
+   By disabling unused ports, using firewalls, and applying patches.
+
+6. **What is a firewall's role regarding ports?**  
+   It filters traffic and blocks/permits access to ports.
+
+7. **What is a port scan and why do attackers perform it?**  
+   It’s a method to discover open ports and services to exploit.
+
+8. **How does Wireshark complement port scanning?**  
+   It captures and analyzes network packets during scans.
